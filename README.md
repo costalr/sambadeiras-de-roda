@@ -7,3 +7,5 @@ e memória coletiva.
 ## Documentação
 
 - [Especificação do MVP](docs/especificacao-mvp.md)
+
+- [Versão visual da especificação do MVP (v0.1)](docs/artefatos/especificacao-mvp-v0.1.pdf)
